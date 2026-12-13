@@ -216,4 +216,4 @@ running the loader without administrator rights, or from another overlay
 
 ---
 
-*grand-theft-auto-5-overlay-pack · Updated 2026-12-12 · Shared under the MIT License*
+*grand-theft-auto-5-overlay-pack · Updated 2026-12-13 · Shared under the MIT License*
